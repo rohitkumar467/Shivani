@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year 2027 ❤</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<canvas id="sky"></canvas>
+
+<div id="intro">
+  <div>
+    <p class="small">A little surprise for</p>
+    <h1 class="script name"></h1>
+    <button id="open" aria-label="Open your gift">🎁</button>
+    <p class="small">Tap the gift to open</p>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="frame"><img data-img="images/hero/hero" alt="Us"></div>
+    <h1 class="script title">Happy New Year<span>2027</span></h1>
+    <p class="lead">My favourite <b class="name"></b></p>
+    <div id="count">
+      <div><b id="d">0</b><small>days</small></div><div><b id="h">0</b><small>hours</small></div>
+      <div><b id="m">0</b><small>minutes</small></div><div><b id="s">0</b><small>seconds</small></div>
+    </div>
+    <p id="countText">until our 2027 begins</p>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script">A letter for you</h2>
+    <div class="letter"><p id="letter"></p><p class="script sign"></p></div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script">Our gallery</h2>
+    <div id="gallery" class="gallery"></div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script">Our story</h2>
+    <div id="memories"></div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script">Why you're special</h2>
+    <p class="hint">Tap each card</p>
+    <div id="reasons" class="cards"></div>
+  </section>
+
+  <section class="reveal end">
+    <h2 class="script">One last thing…</h2>
+    <button id="boom" class="btn">Light up the sky ✨</button>
+    <p id="wish" class="script"></p>
+  </section>
+</main>
+
+<div id="box" hidden><img alt=""><p></p></div>
+<button id="music" hidden aria-label="Play or pause music">♪</button>
+<audio id="song" src="music/song.mp3" loop preload="auto"></audio>
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
